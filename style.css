@@ -1,0 +1,147 @@
+/* ===== Variáveis de tema ===== */
+body[data-theme="light"] {
+  --bg: #f7f9fc;
+  --card-bg: #ffffff;
+  --text: #1a1a1a;
+  --border: #e6e9f0;
+  --link: #4a6cf7;
+  --button-bg: #4a6cf7;
+  --button-bg-hover: #3d5be0;
+  --danger-bg: #e74c3c;
+  --danger-bg-hover: #c0392b;
+}
+
+body[data-theme="dark"] {
+  --bg: #1e1f22;
+  --card-bg: #2a2b2f;
+  --text: #e6e6e6;
+  --border: #3a3b3f;
+  --link: #7aa2ff;
+  --button-bg: #5568ff;
+  --button-bg-hover: #4454d8;
+  --danger-bg: #d64545;
+  --danger-bg-hover: #b73838;
+}
+
+/* ===== Layout geral ===== */
+body {
+  font-family: Inter, Arial, sans-serif;
+  width: 360px;
+  padding: 16px;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.25s, color 0.25s;
+}
+
+h2, h3 {
+  margin: 0 0 12px 0;
+  font-weight: 600;
+}
+
+/* ===== Botão de tema ===== */
+.theme-toggle {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  background: var(--button-bg);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: background 0.25s;
+}
+
+.theme-toggle:hover {
+  background: var(--button-bg-hover);
+}
+
+/* ===== Campo de criação ===== */
+.create {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+#create input,
+#minutes {
+  width: 80px;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text);
+  font-size: 14px;
+  transition: background 0.25s, color 0.25s, border 0.25s;
+}
+
+#addBtn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: var(--button-bg);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+#addBtn:hover {
+  background: var(--button-bg-hover);
+}
+
+/* ===== Cartões ===== */
+.timer {
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+  border: 1px solid var(--border);
+  transition: background 0.25s, border 0.25s;
+}
+
+.timer strong {
+  font-size: 15px;
+}
+
+.timer div {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* ===== Links ===== */
+.timer a {
+  color: var(--link);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.timer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Botões ===== */
+.timer button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  background: var(--danger-bg);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+.timer button:hover {
+  background: var(--danger-bg-hover);
+}
+
+/* ===== Mensagens vazias ===== */
+em {
+  color: #999;
+  font-size: 14px;
+}
